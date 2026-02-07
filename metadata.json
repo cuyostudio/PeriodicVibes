@@ -1,0 +1,5 @@
+{
+  "name": "PeriodicTable.app",
+  "description": "An interactive, animated periodic table for exploring elements visually.",
+  "requestFramePermissions": []
+}
